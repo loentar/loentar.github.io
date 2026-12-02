@@ -1,0 +1,57 @@
+[
+  {
+	"author": "Loentar",
+	"description": "Разработчик программного обеспечения и 2D/3D-художник",
+	"website": "https://loentar.moe/",
+	"hidden": false,
+	"games": [
+	  {
+		"id": "snaily",
+		"hidden": false,
+		"icon": "https://loentar.moe/about/assets/snaily-icon.png",
+		"name": "Snaily",
+		"description": "Помогай Снейли собирать лакомства, примеряй аксессуары и заводи милых друзей.",
+		"landing": "https://loentar.moe/about/dev-snaily/",
+		"android": "https://www.rustore.ru/catalog/app/moe.loentar.snaily",
+		"ios": null
+	  },
+	  {
+		"id": "shining_little",
+		"hidden": false,
+		"icon": "https://loentar.moe/about/assets/shining-little.webp",
+		"name": "Shining⭐Little",
+		"description": "Создавай и наряжай милых персонажей! Ставь их на аватар и делись с друзьями.",
+		"landing": "https://loentar.moe/sl/",
+		"android": "https://www.rustore.ru/catalog/app/personal.loentar.shininglittle",
+		"ios": null
+	  }
+	]
+  },
+  {
+	"author": "MyFavoriteColorIsGreen",
+	"description": "Разработчик мобильных приложений",
+	"hidden": false,
+	"games": [
+	  {
+		"id": "colormania",
+		"hidden": false,
+		"icon": "http://loentar.github.io/games/icons/colormania.webp",
+		"name": "ColorMania: Cube Blast",
+		"description": "Головоломка с кубиками: нажимай на 3 или больше. Тренируй логику и отдыхай.",
+		"landing": null,
+		"android": "https://www.rustore.ru/catalog/app/com.mfcg.color.mania",
+		"ios": null
+	  },
+          {
+		"id": "scepka",
+		"hidden": false,
+		"icon": "http://loentar.github.io/games/icons/scepka.webp",
+		"name": "Сцепка: игра в слова и фразы",
+		"description": "Сцепка — головоломка про живой русский язык. В каждой задаче две неполные фразы, и одно слово должно закончить обе сразу.",
+		"landing": null,
+		"android": "https://www.rustore.ru/catalog/app/com.mfcg.words.scepka",
+		"ios": null
+	  }
+	]
+  }
+]
