@@ -30,7 +30,7 @@
   {
 	"author": "MyFavoriteColorIsGreen",
 	"description": "Разработчик мобильных приложений",
-	"hidden": false,
+	"hidden": true,
 	"games": [
 	  {
 		"id": "colormania",
